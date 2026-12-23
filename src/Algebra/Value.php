@@ -24,10 +24,10 @@ enum Value
      * This allows to safely check if numbers are this integer without computing
      * the real value.
      */
-    public function is(Implementation $number): bool
+    public function matches(Implementation $number): bool
     {
         if ($number instanceof Native) {
-            return $number->is($this);
+            return $number->matches($this);
         }
 
         // todo allow to optimize on addition, multiplication and subtraction ?

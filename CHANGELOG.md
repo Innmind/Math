@@ -6,6 +6,10 @@
 
 - Requires `innmind/static-analysis:~2.1`
 
+### Fixed
+
+- Usage of the new reserved `is` keyword
+
 ## 7.1.0 - 2026-08-16
 
 ### Changed

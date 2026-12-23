@@ -35,7 +35,7 @@ final class Power implements Implementation
         $number = $this->number->optimize();
         $power = $this->power->optimize();
 
-        if ($number instanceof SquareRoot && Value::two->is($power)) {
+        if ($number instanceof SquareRoot && Value::two->matches($power)) {
             return $number->number()->optimize();
         }
 
@@ -52,7 +52,7 @@ final class Power implements Implementation
 
     public function square(): bool
     {
-        return Value::two->is($this->power->optimize());
+        return Value::two->matches($this->power->optimize());
     }
 
     #[\Override]
