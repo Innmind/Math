@@ -70,6 +70,7 @@ final class Native implements Implementation
             return $this->value === $number->value;
         }
 
+        /** @psalm-suppress LooseEqualityComparison */
         return $this->value() == $number->value();
     }
 

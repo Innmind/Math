@@ -17,6 +17,9 @@ final class Median
 {
     private Number $result;
 
+    /**
+     * @no-named-arguments
+     */
     private function __construct(Number $first, Number ...$values)
     {
         $sequence = Sequence::of($first, ...$values)->sort(asc(...));
@@ -29,6 +32,7 @@ final class Median
 
     /**
      * @psalm-pure
+     * @no-named-arguments
      */
     #[\NoDiscard]
     public static function of(Number $first, Number ...$values): self

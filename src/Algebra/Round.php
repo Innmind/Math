@@ -11,7 +11,7 @@ final class Round implements Implementation
 {
     /**
      * @param int<0, max> $precision
-     * @param int<0, max> $mode
+     * @param int<1, 4> $mode
      */
     private function __construct(
         private Implementation $number,
