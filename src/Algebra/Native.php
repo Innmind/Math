@@ -59,7 +59,7 @@ final class Native implements Implementation
         return $this;
     }
 
-    public function is(Value $value): bool
+    public function matches(Value $value): bool
     {
         return $this->value === $value;
     }

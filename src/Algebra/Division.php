@@ -16,7 +16,7 @@ final class Division implements Implementation
 
     private function __construct(Implementation $dividend, Implementation $divisor)
     {
-        if ($divisor->optimize()->memoize()->is(Value::zero)) {
+        if ($divisor->optimize()->memoize()->matches(Value::zero)) {
             throw new DivisionByZero;
         }
 
@@ -61,7 +61,7 @@ final class Division implements Implementation
         $dividend = $this->dividend->optimize();
         $divisor = $this->divisor->optimize();
 
-        if (Value::one->is($divisor)) {
+        if (Value::one->matches($divisor)) {
             return $dividend;
         }
 
