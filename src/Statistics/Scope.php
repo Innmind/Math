@@ -20,6 +20,9 @@ final class Scope
 {
     private Number $result;
 
+    /**
+     * @no-named-arguments
+     */
     private function __construct(
         Number $first,
         Number $second,
@@ -35,6 +38,7 @@ final class Scope
 
     /**
      * @psalm-pure
+     * @no-named-arguments
      */
     #[\NoDiscard]
     public static function of(

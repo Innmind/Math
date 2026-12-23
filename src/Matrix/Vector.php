@@ -28,6 +28,7 @@ final class Vector
 
     /**
      * @psalm-pure
+     * @no-named-arguments
      */
     #[\NoDiscard]
     public static function of(Number $number, Number ...$numbers): self
